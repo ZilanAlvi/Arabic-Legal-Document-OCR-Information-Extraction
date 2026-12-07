@@ -151,7 +151,7 @@ from transformers import (
     Gemma3ForConditionalGeneration
 )
 
-model_id = "bakrianoo/arabic-legal-documents-ocr-1.0"
+model_id = ""
 
 # Load model
 model = Gemma3ForConditionalGeneration.from_pretrained(
@@ -217,7 +217,7 @@ The model can also be served through a vLLM OpenAI-compatible API.
 ### Start the Server
 
 ```bash
-vllm serve "bakrianoo/arabic-legal-documents-ocr-1.0" \
+vllm serve "" \
     --dtype bfloat16 \
     --gpu_memory_utilization 0.8 \
     --enable-chunked-prefill \
@@ -248,7 +248,7 @@ image_base64 = preprocess_image(
 )
 
 response = client.chat.completions.create(
-    model="bakrianoo/arabic-legal-documents-ocr-1.0",
+    model="",
     messages=[
         {
             "role": "user",
